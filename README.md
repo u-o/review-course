@@ -11,7 +11,6 @@ Reading Theatre Reviews Digitally: An Introduction to Distant Reading
 | 04 – Tables and Data Models | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/04_tables.ipynb) |
 | 05 – The NLP Pipeline | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/05_nlp_pipeline.ipynb) |
 | 06 – nachtkritik: Metadata, Completeness, Subcorpora | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/06_nachtkritik_metadata.ipynb) |
-| 08 – Corona and the Theatre (1): Question and Metadata | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/08_corona_1_metadata.ipynb) |
 
 ## Python Basics
 
@@ -31,3 +30,9 @@ Start with the check notebook, then continue with the practice notebook for your
 | 1 – Strings and Lists | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/python-practice-1.ipynb) |
 | 2 – Loops, Decisions, Counting | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/python-practice-2.ipynb) |
 | 3 – Records and Tables | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/python-practice-3.ipynb) |
+
+## Sample Project: Corona and the Theatre
+
+| Notebook | |
+|---|---|
+| 08 – Corona and the Theatre (1): Question and Metadata | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/08_corona_1_metadata.ipynb) |
