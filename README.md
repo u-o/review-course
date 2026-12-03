@@ -11,6 +11,7 @@ Reading Theatre Reviews Digitally: An Introduction to Distant Reading
 | 04 – Tables and Data Models | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/04_tables.ipynb) |
 | 05 – The NLP Pipeline | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/05_nlp_pipeline.ipynb) |
 | 06 – nachtkritik: Metadata, Completeness, Subcorpora | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/06_nachtkritik_metadata.ipynb) |
+| 08 – Corona and the Theatre (1): Question and Metadata | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/08_corona_1_metadata.ipynb) |
 
 ## Python Basics
 
