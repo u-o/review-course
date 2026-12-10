@@ -36,3 +36,6 @@ Start with the check notebook, then continue with the practice notebook for your
 | Notebook | |
 |---|---|
 | 08 – Corona and the Theatre (1): Question and Metadata | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/08_corona_1_metadata.ipynb) |
+| 09 – Corona and the Theatre (2): Words, Collocations, Bag of Words | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/09_corona_2_texts.ipynb) |
+| 10 – Corona and the Theatre (3): Lemmas and Subjects with spaCy | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/10_corona_3_spacy.ipynb) |
+| 11 – Corona and the Theatre (4): From a Concept to a Measurement (Balme's Legitimation Myths) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/u-o/review-course/blob/main/notebooks/11_corona_4_legitimation.ipynb) |
